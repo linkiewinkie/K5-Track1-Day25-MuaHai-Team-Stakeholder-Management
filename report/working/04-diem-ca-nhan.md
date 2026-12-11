@@ -6,4 +6,4 @@ Trong 5 phút, mỗi người chấm 1–5 cho cả bốn khía cạnh. Sau đó
 | --- | --- | --- | --- | --- | --- |
 | Đặng Minh Thu (nháp, Thu xác nhận lại) | 4 | 3 | 4 | 3 | Chất lượng AI: bộ kiểm thử đạt gần hết, chưa dùng thật. Tiến độ và tốc độ: P90 31 giây chưa đạt, chưa chạy thử với người dùng thật. |
 | Nguyễn Xuân Khánh Linh (TV1) | [1–5] | [1–5] | [1–5] | [1–5] | [TV1 điền] |
-| Nguyễn Thị Khánh Linh (TV3) | [1–5] | [1–5] | [1–5] | [1–5] | [TV3 điền] |
+| Nguyễn Thị Khánh Linh (TV3) | 5 | 5 | 5 | 5 | Người dùng đánh giá cả bốn mục tốt/Pass ngày 11/12/2026; quy đổi mức tốt thành 5/5. Đây là tự đánh giá, không phải kết quả kiểm thử mới. |

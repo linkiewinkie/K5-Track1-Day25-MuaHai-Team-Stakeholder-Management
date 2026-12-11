@@ -56,14 +56,15 @@ TV2/TV3 cần bổ sung mẫu đo, dữ liệu được phép dùng, phiên bả
 - Theo phần TV2 ở commit `d27c341`: viết pitch Manager, phản biện và RACI sáu dòng; đề xuất thứ tự ba vị trí, pitch cá nhân và điểm nháp. Nội dung đã được tích hợp vào bài 2–4; pitch cá nhân được giữ dưới đây.
 - Điều đã học theo ghi chép TV2: pitch cần mở bằng đề xuất và nói rõ P90 31 giây chưa đạt mục tiêu 30 giây; RACI tách việc team với quyết định Manager.
 - Pitch Marketer (bản TV2, chưa có bằng chứng đã trình): Anh/chị có thể tìm nguyên nhân mất khách nhanh hơn khi thử FunnelDoctor, vì nó ghép dữ liệu Ads, chat, đơn và giao hàng để chỉ ra khâu tụt. Mỗi nhận định có mã bằng chứng để anh/chị kiểm tra, sửa hoặc bác bỏ, và hệ thống chỉ đọc nên không tự đổi quảng cáo hay nhắn khách. Em xin anh/chị thử hai tuần với các phân tích hằng ngày và phản hồi về tỷ lệ đề xuất đáng tin.
-- Điểm nháp: chất lượng AI 4, tiến độ 3, tinh thần 4, tốc độ 3; Thu cần xác nhận lại. Chưa có điểm TV1/TV3 để tổng hợp nhóm.
+- Điểm nháp: chất lượng AI 4, tiến độ 3, tinh thần 4, tốc độ 3; Thu cần xác nhận lại. Đã có tự đánh giá TV3; còn thiếu điểm TV1 để tổng hợp nhóm.
 
 ### NguyenThiKhanhLinh-2A202603845
 
 - Bản soạn với AI: rà sáu stakeholder thiên về dữ liệu/kỹ thuật/bảo mật, rà RACI và hai dòng bắt buộc, pitch ba câu cho người giữ dữ liệu, hoàn thiện thiết kế AI team và ba hành động 30 ngày.
 - Bằng chứng: [bài 1](report/team/01-stakeholder.md), [bài 2](report/team/02-pitch-raci.md), [bài 3](report/team/03-ai-team.md), [bài 4](report/team/04-team-health-growth.md). Đây là bằng chứng bản soạn, chưa chứng minh đã tham gia thảo luận hoặc triển khai.
-- Nội dung học tập để tự xác nhận: phân biệt cấu trúc tập trung với loại Stream-aligned; giữ trách nhiệm dừng trong team; gắn ưu tiên nhân sự với việc đo pilot và kiểm soát dữ liệu. TV3 bổ sung điều thực sự đã học sau rà bài.
-- Cần hoàn tất: tự chấm bốn điểm, kiểm tra năng lực/vai trò được giao, nhận tổng hợp TV2 và ghi kết luận thảo luận vào bài 4.
+- Nội dung học tập trong bản báo cáo đã được người dùng đánh giá Pass: phân biệt cấu trúc tập trung với loại Stream-aligned; giữ trách nhiệm dừng trong team; gắn ưu tiên nhân sự với việc đo pilot và kiểm soát dữ liệu.
+- Tự đánh giá TV3: chất lượng AI 5/5, tiến độ 5/5, tinh thần 5/5, tốc độ ra sản phẩm 5/5; quy đổi từ phản hồi người dùng “đều tốt, cho Pass” ngày 11/12/2026. Đã cập nhật phiếu cá nhân và bài 4.
+- Người dùng đã rà bản báo cáo và đánh giá Pass. Phần tổng hợp nhóm còn phụ thuộc phiếu TV1, xác nhận điểm TV2 và kết luận trao đổi; không ghi các mục đó là đã hoàn tất.
 
 ## Trước khi nộp LMS
 

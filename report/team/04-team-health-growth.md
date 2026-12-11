@@ -1,15 +1,15 @@
 # Bài 4 · Team Health & Growth Plan · FunnelDoctor
 
-**D1–D30:** tính từ ngày nhóm chốt bắt đầu. Hiện chỉ có điểm nháp của Thu từ commit `d27c341`, chưa được Thu xác nhận lại; TV1/TV3 chưa cung cấp điểm. Không coi một phiếu là điểm nhóm.
+**D1–D30:** tính từ ngày nhóm chốt bắt đầu. Có điểm nháp của Thu từ commit `d27c341` (chờ Thu xác nhận) và tự đánh giá TV3: tốt/Pass cả bốn mục, quy đổi 5/5 theo phản hồi người dùng ngày 11/12/2026. TV1 chưa có điểm nên chưa chốt tổng hợp nhóm.
 
 | Khía cạnh | Điểm TV1 / TV2 / TV3 | Trung bình nhóm | Thấp–cao | Ghi chú / căn cứ |
 | --- | --- | --- | --- | --- |
-| Chất lượng AI | Chưa có / 4 (nháp) / Chưa có | Chờ đủ 3 phiếu | Chưa tính | Kết quả kiểm thử do TV2 ghi nhận tốt; chưa đo pilot thực tế. |
-| Tiến độ | Chưa có / 3 (nháp) / Chưa có | Chờ đủ 3 phiếu | Chưa tính | P90 31 giây chưa đạt ngưỡng 30 giây; chưa chạy thử với người dùng. |
-| Tinh thần team | Chưa có / 4 (nháp) / Chưa có | Chờ đủ 3 phiếu | Chưa tính | Chưa có quan sát từ cả nhóm; cần hỏi tải việc và khả năng nêu trở ngại. |
-| Tốc độ ra sản phẩm | Chưa có / 3 (nháp) / Chưa có | Chờ đủ 3 phiếu | Chưa tính | Cần đo thời gian từ yêu cầu sửa đến bản được Marketer dùng. |
+| Chất lượng AI | Chưa có / 4 (nháp) / 5 | Chờ đủ 3 phiếu | Chưa tính | Kết quả kiểm thử do TV2 ghi nhận tốt; chưa đo pilot thực tế. |
+| Tiến độ | Chưa có / 3 (nháp) / 5 | Chờ đủ 3 phiếu | Chưa tính | P90 31 giây chưa đạt ngưỡng 30 giây; chưa chạy thử với người dùng. |
+| Tinh thần team | Chưa có / 4 (nháp) / 5 | Chờ đủ 3 phiếu | Chưa tính | Chưa có quan sát từ cả nhóm; cần hỏi tải việc và khả năng nêu trở ngại. |
+| Tốc độ ra sản phẩm | Chưa có / 3 (nháp) / 5 | Chờ đủ 3 phiếu | Chưa tính | Cần đo thời gian từ yêu cầu sửa đến bản được Marketer dùng. |
 
-**Chênh lệch và điều rút ra:** chưa thể kết luận khi thiếu phiếu và trao đổi thật. D1 thu điểm 1–5 kèm ví dụ của cả ba; TV2 tính TB = tổng/3, khoảng min–max, độ lệch max−min. Bàn khía cạnh lệch lớn nhất (ghi tất cả nếu đồng hạng); TV3 ghi nguyên nhân và điều nhóm thống nhất. Ba ưu tiên dưới đây dựa trên khoảng trống đã ghi trong bài 2, cần rà lại sau thảo luận.
+**Chênh lệch và điều rút ra:** TV3 đánh giá cả bốn mục tốt/Pass. So với điểm nháp TV2, tiến độ và tốc độ ra sản phẩm cùng lệch 2 điểm, lớn nhất trong hai phiếu hiện có; chất lượng AI và tinh thần lệch 1 điểm. Đây là đối chiếu tạm thời, chưa phải kết luận thảo luận nhóm; cần làm rõ cách nhìn về P90 và tiến độ pilot khi nhận phiếu TV1. D1 thu điểm 1–5 kèm ví dụ của cả ba; TV2 tính TB = tổng/3, khoảng min–max, độ lệch max−min. Bàn khía cạnh lệch lớn nhất (ghi tất cả nếu đồng hạng); TV3 ghi nguyên nhân và điều nhóm thống nhất. Ba ưu tiên dưới đây dựa trên khoảng trống đã ghi trong bài 2, cần rà lại sau thảo luận.
 
 | Cải thiện | Việc làm trong 30 ngày | Phụ trách | Dấu hiệu hoàn thành |
 | --- | --- | --- | --- |
