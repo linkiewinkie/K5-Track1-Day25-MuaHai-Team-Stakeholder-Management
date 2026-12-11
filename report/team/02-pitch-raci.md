@@ -9,15 +9,11 @@ Dự án: **FunnelDoctor** — AI Agent chẩn đoán phễu bán hàng (Faceboo
 
 ## Pitch của nhóm · tối đa nửa trang
 
-- **Kết luận / đề xuất:** Cho phép chạy thử FunnelDoctor 2 tuần với 2–3 Marketer, ở chế độ chỉ đọc và Manager vẫn là người duyệt cuối. Hết 2 tuần, Manager quyết định dùng chính thức hay không dựa trên số đo.
-- **Lý do:** Tìm nguyên nhân mất khách hiện mất trung bình 6,2 giờ mỗi lần phân tích. Agent rút ngắn bước này, còn trợ lý Manager xếp hạng ưu tiên để đề xuất tăng lên mà Manager không bị quá tải. Chạy thử có giới hạn thì rủi ro thấp: AI không được tự đổi quảng cáo, giá hay nhắn khách.
-- **Bằng chứng:**
-  - Khảo sát 100 chuyên gia marketing: 6,2 giờ mỗi lần tìm nguyên nhân (số liệu của team).
-  - Bộ kiểm thử xây từ quy trình thực tế của chuyên gia: lỗi xử lý 0%, xác định đúng khâu tụt 100%, nguyên nhân đúng trong Top-3 là 100%, câu hỏi tự do 87,9%, không lộ PII 100%, chi phí 0,027 USD/câu hỏi (mục tiêu ≤ 0,05).
-  - Trợ lý Manager: giảm 60% số thao tác so với thủ công, chọn đúng công cụ 96,3%, chặn 112/112 ca tấn công thử.
-  - Điểm chưa đạt: thời gian phản hồi P90 là 31 giây, mục tiêu ≤ 30 giây.
-  - Giới hạn cần nói thẳng: bộ kiểm thử là dữ liệu của team, chưa phải dùng thật. Vì vậy cần chạy thử để đo. Chỉ số North Star là tỷ lệ đề xuất AI được Marketer phê duyệt, mục tiêu 90%. Con số này cần đo lại trong 2 tuần chạy thử.
-- **Việc cần quyết định:** Manager chốt **trước thứ Sáu tuần này** về 3 việc: (1) đồng ý chạy thử 2 tuần với 2–3 Marketer, (2) đồng ý ngưỡng thành công (tỷ lệ duyệt ≥ 90%, P90 ≤ 30 giây, 0 lần lộ PII), (3) cử một người đại diện xem báo cáo cuối tuần 1 và tuần 2.
+Đề xuất Manager duyệt pilot FunnelDoctor 2 tuần với 2–3 Marketer, chỉ đọc dữ liệu, giới hạn số đề xuất mỗi ngày và duyệt cuối bởi Manager. Nhóm cần kiểm chứng lợi ích phân tích phễu mà không tăng quá tải duyệt hoặc để AI tự đổi quảng cáo, giá hay nhắn khách.
+
+Theo kết quả TV2 ghi trong commit `d27c341`, khảo sát nêu 6,2 giờ/lần phân tích; bộ test có Top-3 nguyên nhân đúng 100%, câu hỏi tự do 87,9%, chi phí 0,027 USD/câu; trợ lý Manager giảm 60% thao tác và chặn 112/112 ca tấn công thử. **P90 31 giây chưa đạt mục tiêu 30 giây.** Các số này chưa kèm dữ liệu gốc trong repo, chưa chứng minh hiệu quả dùng thật; xem [nguồn và giới hạn](../../TEAM.md).
+
+Trước D7 (D1 là ngày nhóm thống nhất bắt đầu), xin Manager duyệt phạm vi, mức trần đề xuất/ngày và ngưỡng pilot: tỷ lệ đề xuất được Marketer duyệt ≥ 90%, P90 ≤ 30 giây, không lộ PII. Thu và TV3 ghi số đếm, thời gian và lỗi theo phiên bản; Manager cử đầu mối rà báo cáo cuối mỗi tuần, rồi quyết định có dùng chính thức sau pilot.
 
 **Phản biện có khả năng gặp:** "Marketer gửi nhiều đề xuất hơn thì tôi duyệt không xuể. AI sai một lần là mất tiền quảng cáo, và tôi là người chịu trách nhiệm."
 
@@ -40,4 +36,10 @@ Vai trò trong team (theo [phân công](../../TEAM.md)): **TV1** = Trưởng nh�
 
 Ghi chú: ở dòng "Xin quyết định dùng chính thức", việc *xin* thuộc team nên A là Trưởng nhóm. Bản thân quyết định cho dùng là của Manager, đã được nêu ở phần "Việc cần quyết định" và cần Manager xác nhận.
 
-Pitch cá nhân 3 câu cho stakeholder khác được làm trong buổi: [phiếu nháp](../working/02-pitch-ca-nhan.md).
+## Rà RACI và pitch cá nhân TV3
+
+TV3 rà: đủ 6 dòng, mỗi dòng một A và ít nhất một R. Dòng phê duyệt đề xuất là quyết định bên ngoài; cần xác nhận Manager là cá nhân có thẩm quyền. Dòng xin dùng chính thức có A là TV1 cho việc chuẩn bị/xin; Manager vẫn quyết định go-live. Chốt điều kiện dừng và ủy quyền thao tác trước pilot để TV3 dừng ngay khi có sự cố, báo I sau; không đợi họp tham vấn khi sự cố xảy ra.
+
+**Người nghe khác Manager: người giữ dữ liệu.** Em đề xuất anh/chị duyệt phạm vi dữ liệu chỉ đọc cho pilot FunnelDoctor trong hai tuần. Nhóm sẽ gửi danh mục trường cần dùng, cách che PII và log truy cập để anh/chị kiểm tra trước khi kết nối. Xin anh/chị xác nhận các trường được phép dùng, thời hạn lưu và đầu mối thu hồi quyền trước D7.
+
+Pitch này là bản soạn, chưa gửi; TV3 cần xác nhận cam kết với người giữ dữ liệu.
