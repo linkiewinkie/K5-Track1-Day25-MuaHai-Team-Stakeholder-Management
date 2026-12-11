@@ -23,7 +23,7 @@
 | [Bài 1](report/team/01-stakeholder.md) | Ma trận và chiến lược đề xuất; TV1 cần xác nhận stakeholder/thái độ. |
 | [Bài 2](report/team/02-pitch-raci.md) | Pitch Manager, phản biện, RACI sáu dòng; có rà soát và pitch cá nhân TV3. |
 | [Bài 3](report/team/03-ai-team.md) | Team tập trung, Stream-aligned, sơ đồ, vai trò và thứ tự ba vị trí. |
-| [Bài 4](report/team/04-team-health-growth.md) | Điểm hiện có, phần còn thiếu và kế hoạch D1–D30. |
+| [Bài 4](report/team/04-team-health-growth.md) | Tự đánh giá TV3, tổng hợp tạm hai phiếu, nhận định chênh lệch và kế hoạch D1–D30 có tiêu chí bàn giao. |
 
 Sản phẩm nộp gồm TEAM và bốn bài theo [SUBMISSION.md](SUBMISSION.md). Các tài liệu hướng dẫn trong repo và phiếu cá nhân trong `report/working/` được giữ để đối chiếu; nội dung TV3 được gộp vào đây hoặc bài tương ứng.
 
@@ -64,7 +64,9 @@ TV2/TV3 cần bổ sung mẫu đo, dữ liệu được phép dùng, phiên bả
 - Bằng chứng: [bài 1](report/team/01-stakeholder.md), [bài 2](report/team/02-pitch-raci.md), [bài 3](report/team/03-ai-team.md), [bài 4](report/team/04-team-health-growth.md). Đây là bằng chứng bản soạn, chưa chứng minh đã tham gia thảo luận hoặc triển khai.
 - Nội dung học tập trong bản báo cáo đã được người dùng đánh giá Pass: phân biệt cấu trúc tập trung với loại Stream-aligned; giữ trách nhiệm dừng trong team; gắn ưu tiên nhân sự với việc đo pilot và kiểm soát dữ liệu.
 - Tự đánh giá TV3: chất lượng AI 5/5, tiến độ 5/5, tinh thần 5/5, tốc độ ra sản phẩm 5/5; quy đổi từ phản hồi người dùng “đều tốt, cho Pass” ngày 11/12/2026. Đã cập nhật phiếu cá nhân và bài 4.
-- Người dùng đã rà bản báo cáo và đánh giá Pass. Phần tổng hợp nhóm còn phụ thuộc phiếu TV1, xác nhận điểm TV2 và kết luận trao đổi; không ghi các mục đó là đã hoàn tất.
+- Đã bổ sung phần TV3 bài 4: trung bình và khoảng điểm tạm của hai phiếu; chỉ ra tiến độ/tốc độ lệch lớn nhất; viết nhận định cá nhân, ba ưu tiên, các mốc D1–D30 và tiêu chí kỹ thuật bàn giao.
+- Năng lực phát triển: Governance cho vai trò kỹ thuật/an toàn, hướng tới L2 qua checklist quyền, kiểm thử PII và diễn tập dừng/khôi phục; đề xuất hợp tác chuyên gia Marketing để chấm pilot.
+- Phần tổng hợp đủ nhóm còn phụ thuộc phiếu TV1, xác nhận điểm TV2 và kết luận trao đổi. Phần tự đánh giá, phân tích và kế hoạch do TV3 phụ trách đã có nội dung; việc triển khai 30 ngày là kế hoạch tương lai.
 
 ## Trước khi nộp LMS
 
