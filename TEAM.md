@@ -25,7 +25,7 @@
 | [Bài 3](report/team/03-ai-team.md) | Team tập trung, Stream-aligned, sơ đồ, vai trò và thứ tự ba vị trí. |
 | [Bài 4](report/team/04-team-health-growth.md) | Điểm hiện có, phần còn thiếu và kế hoạch D1–D30. |
 
-Chỉ giữ TEAM và bốn bài theo danh sách sản phẩm của SUBMISSION; các ghi chép cá nhân cần thiết được gộp vào đây hoặc bài tương ứng.
+Sản phẩm nộp gồm TEAM và bốn bài theo [SUBMISSION.md](SUBMISSION.md). Các tài liệu hướng dẫn trong repo và phiếu cá nhân trong `report/working/` được giữ để đối chiếu; nội dung TV3 được gộp vào đây hoặc bài tương ứng.
 
 ## Căn cứ và giới hạn số liệu
 
