@@ -1,6 +1,21 @@
-# Day 25 · Team & Stakeholder Management
+# MuaHai · Day 25 · Team & Stakeholder Management
 
-**Lab K5 về quản lý stakeholder và tổ chức đội ngũ AI.** Nhóm sử dụng dự án của mình để xác định ai quyết định, ai dùng sản phẩm, ai chịu trách nhiệm khi AI gặp sự cố và team cần bổ sung vai trò nào.
+Nhóm MuaHai đề xuất thử nghiệm **hai tuần với một lớp** để đánh giá AI gợi ý tuyến xử lý phiếu hỗ trợ học viên. Ba tuyến thử nghiệm là học vụ, lịch học và tài khoản. Nhân viên bàn hỗ trợ sàng lọc phiếu, xác nhận hoặc sửa gợi ý trước khi chuyển.
+
+## Bài làm nhóm
+
+| Bài | Kết quả của nhóm | Thành viên chốt |
+| --- | --- | --- |
+| [1 · Stakeholder](report/team/01-stakeholder.md) | Xếp bảy bên vào ma trận và lập kế hoạch làm việc với bốn bên ưu tiên. Trưởng bộ phận hỗ trợ học viên là người nhóm đề xuất xin duyệt. | TV1 |
+| [2 · Pitch và RACI](report/team/02-pitch-raci.md) | Đề nghị duyệt đợt thử, nêu cách đo trên 60 phiếu, điều kiện mở và dừng thử, cùng trách nhiệm cho sáu công việc. | TV2 |
+| [3 · Thiết kế AI team](report/team/03-ai-team.md) | Tổ chức đội tập trung theo luồng gợi ý phân tuyến và xác định ba vị trí cần bổ sung, ưu tiên đầu mối triển khai tại bàn hỗ trợ. | TV3 |
+| [4 · Team Health & Growth Plan](report/team/04-team-health-growth.md) | Đã tổng hợp ba phiếu tự chấm và lập kế hoạch 30 ngày. Nhóm thống nhất ghi vướng mắc vào kênh chung, kèm người phụ trách và thời điểm phản hồi. | TV3, TV2 tổng hợp điểm |
+
+[Thành viên và đóng góp](TEAM.md) · [Phân công theo từng chặng](PHAN-CONG.md) · [Quy cách nộp bài](SUBMISSION.md)
+
+**Tình trạng.** Nhóm đang chuẩn bị xin duyệt phạm vi, lịch trực và quyền sử dụng phiếu. Cỡ mẫu và các ngưỡng trong bài là đề xuất để đánh giá đợt thử.
+
+## Đề bài và cách nộp
 
 > Nhóm commit **mọi file hoặc ảnh sản phẩm vào repo trên GitHub**, sau đó **mỗi cá nhân nộp link repo trên LMS**. Buổi này không yêu cầu trình bày. Quy cách từng bài có trong bảng bên dưới.
 
@@ -14,17 +29,6 @@
 - Đề xuất một quyết định bằng pitch kết luận trước và phân rõ trách nhiệm bằng RACI.
 - Chọn cấu trúc đội ngũ phù hợp với giai đoạn dự án và xếp thứ tự bổ sung ba vị trí.
 - Dùng điểm Team Health để chốt 2–3 việc cải thiện trong 30 ngày.
-
-## Chuẩn bị dự án của nhóm
-
-| Thông tin | Nhóm điền |
-| --- | --- |
-| Tên nhóm | [điền] |
-| Dự án và việc AI hỗ trợ | [điền một câu] |
-| Người dùng trực tiếp và người có quyền quyết định | [điền] |
-| Giai đoạn hiện tại | [ý tưởng, thử nghiệm, đang dùng hoặc giai đoạn phù hợp] |
-| Vấn đề cần xử lý tiếp | [điền một quyết định, trở ngại hoặc khoảng trống đã quan sát] |
-| Thành viên và đóng góp | [Thông tin nhóm](TEAM.md) |
 
 Ghi số liệu đã đo kèm nguồn hoặc bối cảnh đo. Với điều chưa biết, ghi giả định và cách xác minh. Mở [hướng dẫn thực hành](docs/huong-dan-thuc-hanh.md) để làm từng bước và dùng [bài mẫu xuyên suốt](docs/vi-du-xuyen-suot.md) khi cần xem một đầu ra đã điền.
 
@@ -55,7 +59,7 @@ Setup lúc **11:00 trưa, giờ Việt Nam (UTC+7)**. Bốn bài chính chạy t
 | Tra khái niệm, cách điền và câu hỏi tự kiểm | [Mục lục tài liệu](docs/README.md) |
 | Xem bốn bài cùng áp dụng trên một tình huống | [Ví dụ agent tóm tắt báo cáo](docs/vi-du-xuyen-suot.md) |
 | Canh thời gian từng bước | [CHECKPOINTS.md](CHECKPOINTS.md) |
-| Ghi pitch hoặc điểm cá nhân trong lúc làm | [Pitch cá nhân](report/working/02-pitch-ca-nhan.md) · [Điểm Team Health](report/working/04-diem-ca-nhan.md) |
+| Xem phần thực hành cá nhân | [Stakeholder TV1](report/working/01-stakeholder-tv1.md) · [Pitch cá nhân](report/working/02-pitch-ca-nhan.md) · [Điểm Team Health](report/working/04-diem-ca-nhan.md) |
 | Kiểm tra nguyên tắc, điểm và cách nộp | [RULES.md](RULES.md) · [RUBRIC.md](RUBRIC.md) · [SUBMISSION.md](SUBMISSION.md) |
 
 ## Nộp link GitHub trên LMS
@@ -67,7 +71,7 @@ Trưởng nhóm đặt tên fork theo mẫu `K5-<Level/Lop>-Track1-DAY25-<TenNho
 - [ ] Bài 1 có bốn ô ma trận và chiến lược với hành động cụ thể.
 - [ ] Bài 2 có mối lo, pitch vừa giới hạn, phản biện và hai dòng RACI bắt buộc.
 - [ ] Bài 3 có sơ đồ, khoảng trống vai trò và thứ tự ba vị trí.
-- [ ] Bài 4 có bốn điểm Team Health và kế hoạch 30 ngày gói trong một trang.
+- [ ] Bài 4 có điểm tổng hợp từ ba phiếu tự chấm, kết luận trao đổi và kế hoạch 30 ngày gói trong một trang.
 - [ ] Mọi file hoặc ảnh sản phẩm đã nằm trong repo.
 - [ ] Đã điền đầy đủ TEAM.md và đẩy commit cuối.
 - [ ] Mỗi cá nhân đã tự nộp link fork của trưởng nhóm trên LMS trước hạn.
